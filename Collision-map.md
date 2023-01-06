@@ -9,7 +9,7 @@ Source: https://github.com/Skretzo/runelite/blob/shortest-path-collision-map-dum
 2. Replace all instances of the words `mapsquares` with `regions` and `key` with `keys` in the `keys.json` file.
 
 3. Run the [CollisionMapDumper](https://github.com/Skretzo/runelite/blob/f5a286d71c8a7e083accc2035078cc1b738a86b9/cache/src/main/java/net/runelite/cache/CollisionMapDumper.java#L88) with program arguments `--cachedir "input-path" --xteapath "keys.json" --outputdir "output-path"`.
-   * The dumper includes a list of objects that should be excluded from the output collision map. These objects are typically doors, which if not removed would make it impossible to find a path into most buildings. Doors that have associated item or skill requirements are treated as [transports](wiki/Transports).
+   * The dumper includes a list of objects that should be excluded from the output collision map. These objects are typically doors, which if not removed would make it impossible to find a path into most buildings. Doors that have associated item or skill requirements are treated as [transports](Transports).
 
 4. Remove empty collision maps, which are typically inaccessible mapsquares out in the ocean or the void that are filled with only nomove tiles. This will remove about 600 mapsquares or so of the current total of roughly 2100 mapsquares.
 
