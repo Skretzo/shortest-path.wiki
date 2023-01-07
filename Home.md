@@ -1,6 +1,7 @@
-### Collision map
-* [How is the collision map obtained?](wiki/Collision-map)
-### Pathfinding
+### [Collision map](wiki/Collision-map)
+* [How is the collision map obtained?](wiki/Collision-map#creating-a-collision-map)
+* [How is the collision map represented?](wiki/Collision-map#information-about-the-collision-map)
+### [Pathfinding](wiki/Pathfinding)
 * [How does the pathfinding work?](wiki/Pathfinding)
-### Transports
+### [Transports](wiki/Transports)
 * [How are agility shortcuts, boats and teleports collected?](wiki/Transports)
