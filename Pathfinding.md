@@ -1,0 +1,2 @@
+## Algorithm
+OSRS appears to be using the [Breadth-first search (BFS)](https://en.wikipedia.org/wiki/Breadth-first_search) pathfinding algorithm for calculating paths. The plugin is thus implementing BFS to attempt to accurately recreate the same paths as the in-game character would follow.
