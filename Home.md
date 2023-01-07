@@ -4,4 +4,5 @@
 ### [Pathfinding](wiki/Pathfinding)
 * [How does the pathfinding work?](wiki/Pathfinding)
 ### [Transports](wiki/Transports)
-* [How are agility shortcuts, boats and teleports collected?](wiki/Transports)
+* [How are agility shortcuts, boats and teleports represented?](wiki/Transports#information-about-the-transports-data)
+* [How are agility shortcuts, boats and teleports collected?](wiki/Transports#gathering-the-transports-data)
