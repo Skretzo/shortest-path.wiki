@@ -9,7 +9,7 @@ The collision map is a simplified representation of the in-game collision map.
 * Each plane (z-levels 0, 1, 2, 3) is represented by 4 tiles, one for each possible plane.
 * Each mapsquare (64 x 64 tiles) is a separate collision map file `i_j`, where i and j are mapsquare coordinate indices.
 
-The result is a byte array consisting of `width * height * planes * directions = 64 * 64 * 4 * 2 = 32768` bits for collision data and a prefix of 16 bytes for mapsquare `minX`, `minY`, `maxX` and `maxY` coordinates. The byte array is compressed using gzip.
+The resulting collision map files are byte arrays that each consist of `width * height * planes * directions = 64 * 64 * 4 * 2 = 32768` bits for collision data and a prefix of 16 bytes for mapsquare `minX`, `minY`, `maxX` and `maxY` coordinates. Each byte array is compressed using gzip.
 
 This is what the collision map data looks like for Lumbridge at ground level in north/south and west/east direction:
 ![illustration_collision_map_data_lumbridge](https://user-images.githubusercontent.com/53493631/211123643-fbb557f4-af72-4f16-9b04-fc10b42cabfe.png)
