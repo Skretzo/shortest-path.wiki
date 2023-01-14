@@ -3,4 +3,65 @@ OSRS appears to be using the [Breadth-first search (BFS)](https://en.wikipedia.o
 
 However, OSRS pathfinding requires certain considerations and small modifications to traditional BFS:
 * The game is using [Chebyshev distance (also known as chessboard distance)](https://en.wikipedia.org/wiki/Chebyshev_distance) for movement, meaning that the distance to directly adjacent tiles and diagonally adjacent tiles both have a length of 1. Consequently, each game tile has 8 neighbour tiles instead of 4.
-* The game prioritizes directions in the following order: west, east, south, north, south-west, south-east, north-west, north-east. This order must be preserved in the algorithm's [first-in-first-out (FIFO)](https://en.wikipedia.org/wiki/FIFO_(computing_and_electronics)) queue.
+
+<table>
+<tr>
+    <td>2</td>
+    <td>2</td>
+    <td>2</td>
+    <td>2</td>
+    <td>2</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td>1</td>
+    <td>1</td>
+    <td>1</td>
+    <td>2</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td>1</td>
+    <td>0</td>
+    <td>1</td>
+    <td>2</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td>1</td>
+    <td>1</td>
+    <td>1</td>
+    <td>2</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td>2</td>
+    <td>2</td>
+    <td>2</td>
+    <td>2</td>
+</tr>
+</table>
+
+_Chebyshev distance geometry: numbers represent distance from the centre tile_
+
+* The game prioritizes directions in the following order: west, east, south, north, south-west, south-east, north-west, north-east. This order must be preserved in the algorithm's [first-in-first-out (FIFO)](https://en.wikipedia.org/wiki/FIFO_(computing_and_electronics)) queue and when checking for available/blocked neighbour tiles from the [collision map](wiki/Collision-map).
+
+<table>
+<tr>
+    <td>7</td>
+    <td>4</td>
+    <td>8</td>
+</tr>
+<tr>
+    <td>1</td>
+    <td>0</td>
+    <td>2</td>
+</tr>
+<tr>
+    <td>5</td>
+    <td>3</td>
+    <td>6</td>
+</tr>
+</table>
+
+_Direction priority order: 0 = centre, 1 = west, 2 = east, 3 = south, 4 = north, 5 = south-west, 6 = south-east, 7 = north-west, 8 = north-east_
