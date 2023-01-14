@@ -44,7 +44,7 @@ However, OSRS pathfinding requires certain considerations and small modification
 
 _Chebyshev distance geometry: numbers represent distance from the centre tile_
 
-* The game prioritizes directions in the following order: west, east, south, north, south-west, south-east, north-west, north-east. This order must be preserved in the algorithm's [first-in-first-out (FIFO)](https://en.wikipedia.org/wiki/FIFO_(computing_and_electronics)) queue and when checking for available/blocked neighbour tiles from the [collision map](wiki/Collision-map).
+* The game prioritizes directions in the following order: west, east, south, north, south-west, south-east, north-west, north-east. This order must be preserved in the algorithm's [first-in-first-out (FIFO)](https://en.wikipedia.org/wiki/FIFO_(computing_and_electronics)) queue and when checking for available/blocked neighbour tiles from the [collision map](Collision-map).
 
 <table>
 <tr>
