@@ -20,7 +20,7 @@ Source: https://github.com/Skretzo/runelite/blob/shortest-path-collision-map-dum
 
 1. Download a cache and XTEA keys from a specific point in time (e.g. latest) from https://archive.openrs2.org/caches.
 
-2. Replace all instances of the words `mapsquares` with `regions` and `key` with `keys` in the `keys.json` file.
+2. Replace all instances of the words `mapsquare` with `region` and `key` with `keys` in the `keys.json` file.
 
 3. Run the [CollisionMapDumper](https://github.com/Skretzo/runelite/blob/f5a286d71c8a7e083accc2035078cc1b738a86b9/cache/src/main/java/net/runelite/cache/CollisionMapDumper.java#L88) with program arguments `--cachedir "input-path" --xteapath "keys.json" --outputdir "output-path"`.
    * The dumper treats doors as walkable tiles and not walls, because otherwise it would be impossible to find a path into most buildings. However, the dumper also includes a hand-made list of objects that should be [included](https://github.com/Skretzo/runelite/blob/f5a286d71c8a7e083accc2035078cc1b738a86b9/cache/src/main/java/net/runelite/cache/CollisionMapDumper.java#L512-L513)/[excluded](https://github.com/Skretzo/runelite/blob/f5a286d71c8a7e083accc2035078cc1b738a86b9/cache/src/main/java/net/runelite/cache/CollisionMapDumper.java#L497) from the output collision map. These objects are typically doors that have associated item or skill requirements, and should instead be treated as [transports](Transports).
