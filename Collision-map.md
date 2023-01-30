@@ -22,7 +22,7 @@ Source: https://github.com/Skretzo/runelite/blob/shortest-path-collision-map-dum
 
 2. Replace all instances of the words `mapsquare` with `region` and `key` with `keys` in the `keys.json` file.
 
-3. Run the [CollisionMapDumper](https://github.com/Skretzo/runelite/blob/f5a286d71c8a7e083accc2035078cc1b738a86b9/cache/src/main/java/net/runelite/cache/CollisionMapDumper.java#L88) with program arguments `--cachedir "input-path" --xteapath "keys.json" --outputdir "output-path"`.
+3. Run the [CollisionMapDumper](https://github.com/Skretzo/runelite/blob/f5a286d71c8a7e083accc2035078cc1b738a86b9/cache/src/main/java/net/runelite/cache/CollisionMapDumper.java#L88) with program arguments `--cachedir "input-path" --xteapath "keys.json" --outputdir "output-path"` (PS: Java 16 does not seem to work).
    * The dumper treats doors as walkable tiles and not walls, because otherwise it would be impossible to find a path into most buildings. However, the dumper also includes a hand-made list of objects that should be [included](https://github.com/Skretzo/runelite/blob/f5a286d71c8a7e083accc2035078cc1b738a86b9/cache/src/main/java/net/runelite/cache/CollisionMapDumper.java#L512-L513)/[excluded](https://github.com/Skretzo/runelite/blob/f5a286d71c8a7e083accc2035078cc1b738a86b9/cache/src/main/java/net/runelite/cache/CollisionMapDumper.java#L497) from the output collision map. These objects are typically doors that have associated item or skill requirements, and should instead be treated as [transports](Transports).
 
 4. Remove empty collision maps, which are typically inaccessible mapsquares out in the ocean or the void that are filled with only nomove tiles. This will remove about 600 mapsquares or so of the current total of roughly 2100 mapsquares.
