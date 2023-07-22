@@ -1,0 +1,99 @@
+## Version 1.10
+- The plugin is significantly faster and uses less memory, thanks to @jocopa3
+- Added gnome gliders
+- Separated boats into boats, canoes, charter ships and ships
+- Added support for pathfinding inside instanced areas
+- Updated the collision map to 2023-07-12
+
+## Version 1.9.3
+- The time it takes to use a transport is now included in the pathfinding calculation (e.g. cutscene duration, stall delay)
+- The collision map has been updated to cache revision 210 from 2022-12-07
+- Added an option to clear the current path by right-clicking the world map globe button  
+![illustration-clear-path](https://github.com/Skretzo/shortest-path/assets/53493631/1a4e81b2-8192-4141-8249-9b03affb03a8)
+- Added a tooltip on the world map that displays the path tile number from start to finish for the hovered tile  
+![illustration-progress-tooltip](https://github.com/Skretzo/shortest-path/assets/53493631/0f9e3855-5ac8-4c50-89e9-c89c636101ad)
+- Added some missing transports
+
+## Version 1.9.2
+- Added option to change the distance between the displayed tile counter numbers
+
+## Version 1.9.1
+- Added option to toggle fairy rings
+- Added option to toggle boats, ships and canoes
+- Added option to toggle teleportation portals and levers
+- Added some missing crossbow grapple shortcuts
+- Updated the collision map to the Beneath Cursed Sands release
+- Reduced lag in connection with recalculate distance setting
+- Transports used in the path should now be displayed as a dashed line
+- Transports should now only be used if the required quests are completed
+- Fairy rings should now only be used if the required quest and/or miniquest has been completed
+- Fixed wall noclipping related to transports
+- Fixed missing agility requirement for the Al Kharid Palace window shortcut
+- Restricted quest state lookup to when the player is logged in
+
+## Version 1.9
+- Added option to draw the path as a line instead of tiles
+- Fixed transports not properly drawn on the world map
+- Small reorganization of the pathfinder and config usage
+- Added a preliminary fix to prevent paths with an unreachable target from causing client lag by limiting calculation to 2 seconds of no progress
+- The minimap will now display the calculating colour when the path is not complete
+- The position of the minimap overlay is now correctly determined after relogging
+
+## Version 1.8
+- Added option to include agility shortcuts with level requirements in the shortest path
+  - Thanks to @NinjaLikesCheez for working on this
+  - Option to use agility, ranged and strength levels for crossbow grapple shortcuts
+  - Slightly re-format transports.txt
+  - More shortcuts will be added at a later point
+- Properly clipped the minimap drawing area with a mask
+
+## Version 1.7
+- Updated the collision map to 2021-10-07
+  - New Shayzien layout
+  - The Node island
+  - More doors and gates
+- The collision map can now be displayed over the world map
+- Properly removed the target and path when triggering the target reached distance or near path distance
+
+## Version 1.6
+- A manually selected path start position will now be re-used when changing the path target position instead of always defaulting to the current player location
+- Transport lines drawn on the world map will no longer be visible outside the world map widget view
+- Updated the support URL
+- Fixed transport line clipping
+  - Transport line clipping was performed inside a loop which made the map slow
+- Included the z-plane in the distance calculation
+  - Unreachable target destinations should now prioritize pathing on the current z-plane
+- Fixed bug in recalculation distance check
+  - Unreachable target destinations should no longer cause an infinite recalculation distance check
+- Added a clear path option on the minimap
+  - The minimap now has a right-click Clear Path option, similar to in the scene and on the world map
+
+## Version 1.5
+- Removed some unused code
+- Added functionality to bypass the path recalculation distance, which is useful when setting an arbitrary start position
+
+## Version 1.4
+- The Avoid wilderness toggle should now function as described in the config description (avoid wilderness if possible)
+- Added the wilderness ditch to transports.txt  
+![illustration](https://github.com/Skretzo/shortest-path/assets/53493631/e86e855c-94ef-476c-bdd6-f706daec0b65)
+
+## Version 1.3
+- Code reorganization and improvements
+- Added path colour options ([issue 17](https://github.com/Runemoro/shortest-path/issues/17))
+- Added path tile counter ([issue 3](https://github.com/Runemoro/shortest-path/issues/3))
+- Added option to set/clear the path target in the scene (shift right-click)
+- Added option to set path start position (PS: set your recalculate distance considerably high to use this option) ([issue 4](https://github.com/Runemoro/shortest-path/issues/4))
+- Added a plugin icon
+- Fixed offset world map tile drawing ([issue 7](https://github.com/Runemoro/shortest-path/issues/7))
+- Fixed missing fullscreen world map drawing ([issue 5](https://github.com/Runemoro/shortest-path/issues/5))
+
+## Version 1.2
+- Faster pathfinding
+- Path drawn on map while pathfinding
+- Option to avoid wilderness when target isn't in wilderness
+
+## Version 1.1
+- Improved memory usage
+
+## Version 1.0
+- Initial plugin release
