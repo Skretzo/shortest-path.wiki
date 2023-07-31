@@ -1,3 +1,10 @@
+## Version 1.11
+- Another performance improvement, thanks to @jocopa3
+- Added spirit trees
+- The start fairy ring is now displaying the needed fairy ring code
+- Fixed gnome glider quest requirements
+- Added missing dense essence mine agility shortcuts
+
 ## Version 1.10
 - The plugin is significantly faster and uses less memory, thanks to @jocopa3
 - Added gnome gliders
