@@ -1,3 +1,12 @@
+## Version 1.12
+- Updated the collision map to 2023-08-03 to include the Desert Treasure 2 areas
+- Added the new BLS fairy ring south of Mount Quidamortem
+- Added a missing BKS fairy ring for Zanaris
+- Fixed a few smaller stability issues, thanks to @jocopa3
+- Pathfinding is now restarted when the user changes an option related to transports
+- Added an optional debug panel with information about path length, total nodes, number of transports and calculation time, thanks to @jocopa3  
+![debug-panel](https://github.com/Skretzo/shortest-path/assets/53493631/7c76e94c-9a7c-4ce3-bfe1-2aae900979e8)
+
 ## Version 1.11
 - Another performance improvement, thanks to @jocopa3
 - Added spirit trees
