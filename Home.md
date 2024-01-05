@@ -1,4 +1,5 @@
 ### [Changelog](wiki/Changelog)
+* [Version 1.12](wiki/Changelog#version-112)
 * [Version 1.11](wiki/Changelog#version-111)
 * [Version 1.10](wiki/Changelog#version-110)
 * [Version 1.9.3](wiki/Changelog#version-193)
