@@ -6,7 +6,7 @@ The data is stored in text files as rows and columns of linked tiles and associa
 
 * Agility shortcuts, passages, ladders, staircases, doors: [transports.txt](https://github.com/Skretzo/shortest-path/blob/transport-distance/src/main/resources/transports.txt)
 
-| Start<br>X Y Z | Destination<br>X Y Z | Option Target ID | Skill requirements | Item requirements | Quest requirements | Travel time |
+| Origin      | Destination | Option Target ID                  | Skills     | Items          | Quests          | Duration |
 | ----------- | ----------- | --------------------------------- | ---------- | -------------- | --------------- | - |
 | 3142 3513 0 | 3137 3516 0 | Climb-into Underwall tunnel 16530 | 21 Agility |                |                 | 7 |
 | 3137 3516 0 | 3142 3513 0 | Climb-into Underwall tunnel 16529 | 21 Agility |                |                 | 7 |
@@ -19,7 +19,7 @@ The data is stored in text files as rows and columns of linked tiles and associa
 
 * Boats, ships, canoes: [boats.txt](https://github.com/Skretzo/shortest-path/blob/transport-distance/src/main/resources/boats.txt)
 
-| Start<br>X Y Z | Destination<br>X Y Z | Option Target ID | Skill requirements | Item requirements | Quest requirements | Travel time |
+| Origin      | Destination | Option Target ID                 | Skills         | Items        | Quests   | Duration |
 | ----------- | ----------- | -------------------------------- | -------------- | ------------ | -------- | -- |
 | 3029 3217 0 | 2956 3146 0 | Pay-fare Captain Tobias 3644     |                | 30 Coins     |          | 10 |
 | 2956 3146 0 | 3029 3217 0 | Pay-Fare Customs officer 3648    |                | 30 Coins     |          | 10 |
@@ -30,7 +30,7 @@ The data is stored in text files as rows and columns of linked tiles and associa
 
 * Teleportation levers and portals: [teleports.txt](https://github.com/Skretzo/shortest-path/blob/transport-distance/src/main/resources/teleports.txt)
 
-| Start<br>X Y Z | Destination<br>X Y Z | Option Target ID | Skill requirements | Item requirements | Quest requirements | Travel time |
+| Origin      | Destination | Option Target ID        | Skills | Items | Quests | Duration |
 | ----------- | ----------- | ----------------------- | - | - | - | - |
 | 2595 3087 2 | 3109 3159 0 | Enter Magic Portal 2156 |   |   |   | 1 |
 | 2595 3088 2 | 3109 3159 0 | Enter Magic Portal 2156 |   |   |   | 1 |
@@ -39,12 +39,16 @@ The data is stored in text files as rows and columns of linked tiles and associa
 
 * Fairy rings: [fairy_rings.txt](https://github.com/Skretzo/shortest-path/blob/transport-distance/src/main/resources/fairy_rings.txt)
 
-| X    | Y    | Z | Fairy code      | Skill requirements | Item requirements | Quest requirements |
-| ---- | ---- | - | --------------- | ------------------ | ----------------- | ------------------ |
-| 2412 | 4434 | 0 | ZANARIS         |                    |                   |                    |
-| 2700 | 3247 | 0 | AIR             |                    |                   |                    |
-| 2328 | 4426 | 0 | AIR_DLR_DJQ_AJS |                    |                   |                    |
-| 2650 | 4730 | 0 | BJR             |                    |                   | Holy Grail         |
+| Origin      | Destination | Skills | Items | Quests | Duration | Display info |
+| ----------- | ----------- | - | - | - | - | --------------- |
+| 2412 4434 0 |             |   |   |   | 5 | ZANARIS         |
+| 2996 3114 0 |             |   |   |   | 5 | AIQ             |
+| 2700 3247 0 |             |   |   |   | 5 | AIR             |
+| 2328 4426 0 |             |   |   |   | 5 | AIR DLR DJQ AJS |
+|             | 2412 4434 0 |   |   |   | 5 | ZANARIS         |
+|             | 2996 3114 0 |   |   |   | 5 | AIQ             |
+|             | 2700 3247 0 |   |   |   | 5 | AIR             |
+|             | 2328 4426 0 |   |   |   | 5 | AIR DLR DJQ AJS |
 
 ## Gathering the transports data
 
