@@ -5,7 +5,7 @@ The shortest path plugin can be used in other plugins through the [Plugin Messag
   - `path` is the name that can be used to display a path.
     - `start` is the [Map](https://docs.oracle.com/javase/8/docs/api/?java/util/Map.html) key that specifies the path WorldPoint start location (defaults to current location of the player if omitted).
     - `target` is the [Map](https://docs.oracle.com/javase/8/docs/api/?java/util/Map.html) key that specifies the path WorldPoint end location.
-  - `clear` is the name that can be used to remove the currently displayed path.
+  - `clear` is the name that can be used to remove the currently displayed path. This will also clear any config overrides.
   - `config` is the optional [Map](https://docs.oracle.com/javase/8/docs/api/?java/util/Map.html) key that specifies the config override [Map](https://docs.oracle.com/javase/8/docs/api/?java/util/Map.html) key and value pairs (defaults to using the plugin configured config options).  
 The following are all valid config override keys:
     - boolean `drawCollisionMap`, `drawMap`, `drawMinimap`, `drawTiles`, `drawTransports`, `showTransportInfo`
