@@ -2,6 +2,7 @@
 ### [Collision map](wiki/Collision-map)
 * [How is the collision map represented?](wiki/Collision-map#information-about-the-collision-map)
 * [How is the collision map obtained?](wiki/Collision-map#creating-a-collision-map)
+### [Cross-plugin communication](wiki/Cross-plugin-communication)
 ### [Features](wiki/Features)
 ### [Pathfinding](wiki/Pathfinding)
 * [How does the pathfinding work?](wiki/Pathfinding)
