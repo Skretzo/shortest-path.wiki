@@ -1,0 +1,3 @@
+- Bug Report
+- Feature Request
+- Discord server
