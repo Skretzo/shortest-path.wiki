@@ -10,7 +10,7 @@
     </tr>
     <tr>
       <td><strong>💬 Discord server</strong><br>Found a bug or issue, need help with using the plugin, or just want to talk about it with other people?</td>
-      <td><a href="https://discord.gg/uX47xg8u3M">Open</a></td>
+      <td><a href="https://discord.gg/uX47xg8u3M"><img src="https://github.com/user-attachments/assets/db4d6bfd-9529-4d94-b03d-6c3fd69f855a" alt="Open"></a></td>
     </tr>
   </tbody>
 </table>
