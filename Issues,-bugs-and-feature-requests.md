@@ -14,4 +14,4 @@
     </tr>
   </tbody>
 </table>
-Don't see your issue here? <a href="/Skretzo/issues/new">Open a blank issue.</a>
+Don't see your issue here? <a href="/Skretzo/shortest-path/issues/new">Open a blank issue.</a>
