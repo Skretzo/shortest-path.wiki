@@ -1,3 +1,18 @@
+## Version 1.14.1
+- No longer get item container off the client thread
+- Added Mountain Camp rockslide and boulder
+- Added charter ships for Civitas illa Fortis and Sunset Coast
+
+## Version 1.14
+- Added Keldagrim and Lovakengj minecart network
+- Added wilderness obelisks
+
+## Version 1.13
+- Added teleportation spells
+- Added Shilo Village rock climb shortcut to Nature Altar
+- Added Karamja river stepping stones east of Shilo Village
+- Updated the collision map to the release of While Guthix Sleeps
+
 ## Version 1.12.5
 - Added option to include item teleportation transports. Thanks to @SpecialMike
 
