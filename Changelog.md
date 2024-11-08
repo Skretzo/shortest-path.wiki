@@ -1,3 +1,33 @@
+## Version 1.16.5
+- Added rune pouch check for inventory items
+- Added support for partial quest completion to transports and agility shortcuts
+
+## Version 1.16.4
+- Added assertions and exceptions to handle number format exception errors in transport resource files
+- Added boat between Burgh de Rott, Meiyerditch, Icyene Graveyard and Slepe
+- Added row boat between Port Phasmatys and Slepe
+- Added Port Phasmatys energy barrier gates
+- Added pendant of ates
+
+## Version 1.16.3
+- The draw transports option should now work when you don't have an active shortest path, correctly respect your config options, and no longer include teleports
+- The wilderness ditch has been extended with 11 tiles to reflect the Defender of Varrock update
+
+## Version 1.16.2
+- Added Aldarin charter ship
+- Fixed incorrect item ids for max cape teleports
+
+## Version 1.16.1
+- Added two new Varlamore fairy rings AJP and CKQ
+- Only suggest using Weiss broken fence shortcut after the Making Friends with My Arm quest
+- No longer suggest using permanently closed Meiyerditch doors
+- Fix teleport scrolls, grand seed pod and royal seed pod inventory item ids
+
+## Version 1.16
+- Added quetzals
+- Allow cross-plugin message events to override config values
+- Updated collision map to Varlamore Part 2
+
 ## Version 1.15.3
 - Fix item and spell teleports not always respecting config options
 
