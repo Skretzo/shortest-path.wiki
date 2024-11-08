@@ -1,3 +1,15 @@
+## Version 1.15.3
+- Fix item and spell teleports not always respecting config options
+
+## Version 1.15.2
+- No longer prefer same x- and y-coordinate with different z-plane over a nearby coordinate when the target location is unreachable
+
+## Version 1.15.1
+- Fixed a NullPointerException when pathing between non-instanced and instanced areas with the line path style enabled
+
+## Version 1.15
+- Added support for the [PluginMessage](https://github.com/runelite/runelite/blob/master/runelite-client/src/main/java/net/runelite/client/events/PluginMessage.java) event, which allows other plugins to request the Shortest Path plugin to display a path to a given target location
+
 ## Version 1.14.1
 - No longer get item container off the client thread
 - Added Mountain Camp rockslide and boulder
