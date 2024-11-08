@@ -29,7 +29,7 @@ data.put("start", new WorldPoint(3164, 3483, 0));
 data.put("target", new WorldPoint(2834, 3271, 0));
 Map<String, Object> configOverride = new HashMap<>();
 configOverride.put("colourPath", new Color(255, 255, 0));
-configOverride.put("showTileCounter", TileCounter.DISABLED);
+configOverride.put("showTileCounter", "Disabled");
 data.put("config", configOverride);
 eventBus.post(new PluginMessage("shortestpath", "path", data));
 ```
