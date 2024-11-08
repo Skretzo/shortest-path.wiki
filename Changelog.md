@@ -1,3 +1,29 @@
+## Version 1.12.5
+- Added option to include item teleportation transports. Thanks to @SpecialMike
+
+## Version 1.12.4
+- Fix minimap zoom rendering
+
+## Version 1.12.3
+- Updated the collision map to 2024-03-20 for the Varlamore release
+
+## Version 1.12.2
+- Added option to show transport destination hint info  
+![transport-destination-info](https://github.com/user-attachments/assets/381d1825-c975-44d6-b977-eb3e4a056170)
+
+## Version 1.12.1
+- Updated the collision map to the 2024-01-10 Children of the Sun update
+- Moved transport data from text files to tabulated files
+- Added fairy ring code AKR for Hosidius Vinery
+- Added Tempoross ferry and Ruins of Unkah shantay pass
+- Added agility climbing rocks in the north-east corner of Tree Gnome Stronghold
+- Added Stranglewood rowboat from Mount Quidamortem
+- Added some of the key-locked doors in Melzar's Maze
+- Added Viyeldi caves jagged wall
+- Added Crafting Guild door
+- Added Ice Troll Caves entrance
+- Added agility climbing rocks from the Ruins of Camdozaal entrance to Ice Mountain
+
 ## Version 1.12
 - Updated the collision map to 2023-08-03 to include the Desert Treasure 2 areas
 - Added the new BLS fairy ring south of Mount Quidamortem
