@@ -22,7 +22,7 @@ data.put("target", new WorldPoint(2834, 3271, 0));
 eventBus.post(new PluginMessage("shortestpath", "path", data));
 ```
 
-### Example of how to request displaying a path and override two config options:
+### Example of how to request displaying a path and override three config options:
 ```java
 Map<String, Object> data = new HashMap<>();
 data.put("start", new WorldPoint(3164, 3483, 0));
@@ -30,6 +30,7 @@ data.put("target", new WorldPoint(2834, 3271, 0));
 Map<String, Object> configOverride = new HashMap<>();
 configOverride.put("colourPath", new Color(255, 255, 0));
 configOverride.put("showTileCounter", "Disabled");
+configOverride.put("useTeleportationItems", "Inventory (perm)");
 data.put("config", configOverride);
 eventBus.post(new PluginMessage("shortestpath", "path", data));
 ```
