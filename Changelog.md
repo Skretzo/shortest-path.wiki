@@ -1,3 +1,22 @@
+## Version 1.16.9
+- Added support for pathfinding to multiple targets at once. This allows for requesting to find the closest destination among a set of possible alternatives
+- Added a few predefined destinations to pick from on the world map. More will be added at some point  
+![animation](https://github.com/user-attachments/assets/8554f4ba-212b-42e0-b092-fdc7033699fe)
+- Added a Plugin Message event test plugin to simplify testing
+
+## Version 1.16.8
+- Fix paths that should go through caves  
+![image](https://github.com/user-attachments/assets/e3293028-9b61-4358-b04b-655a27c095ef)
+- Rewrite to create less WorldPoints
+- Limit clue compass transports to league worlds
+
+## Version 1.16.7
+- Added Leagues 5 clue compass teleports
+
+## Version 1.16.6
+- Most spirit trees no longer incorrectly require completion of The Grand Tree quest
+- No longer incorrectly assume that a higher than required Varbit/VarPlayer value gives access (typically only true for quests progress)
+
 ## Version 1.16.5
 - Added rune pouch check for inventory items
 - Added support for partial quest completion to transports and agility shortcuts
