@@ -3,6 +3,7 @@
 - Added a few predefined destinations to pick from on the world map. More will be added at some point  
 ![animation](https://github.com/user-attachments/assets/8554f4ba-212b-42e0-b092-fdc7033699fe)
 - Added a Plugin Message event test plugin to simplify testing
+- Fixed an FPS issue when the minimap is hidden and many menu entries are added (e.g. hovering a stack of ground items).
 
 ## Version 1.16.8
 - Fix paths that should go through caves  
