@@ -1,3 +1,36 @@
+## Version 1.17.4
+- Using the Ardougne Teleport spell now requires having read the Ardougne teleport scroll
+- Added missing agility climbing rocks north of Eagles' Peak
+- Added missing agility balancing ledge in Yanille Dungeon
+- Added missing agility monkeybars in Yanille Dungeon
+- Added missing staircase to Salarin the Twisted in Yanille Dungeon
+- Added missing agility pile of rubble to Salarin the Twisted in Yanille Dungeon
+- Added missing thieving lockpick door in Yanille Dungeon
+- Using non-wilderness teleports such as minigame teleports from upstairs inside the wilderness is now correctly prevented
+
+## Version 1.17.3
+- Add missing stairs and ladders for clue locations in Shayzien, the Lighthouse, the Tree Gnome agility course and the Fortis Colosseum
+
+## Version 1.17.2
+- Correctly identify built quetzal landing sites
+
+## Version 1.17.1
+- Added agility shortcut fence south of Varrock
+- Added boat between Molch Island, Molch, Battlefront and Shayzien
+- Added Mage Training Arena minigame teleport unlock requirement
+- Added page check and charge check for Khared's memoir and Book of the dead
+
+## Version 1.17
+- Item requirements are now properly handling quantities and item variations
+- Added an option to specify a maximum currency threshold per transport
+- Added option to use minigame teleports
+- Ferox Enclave and the peninsula north of Black Knights' Fortress is no longer considered as in the wilderness
+- The avoid wilderness config option should now be respected when multiple targets are selected
+- The collision map was updated to 2025-02-18 for the Royal Titans Combat Achievements update
+- Added option to use the hot air balloon transportation system
+- Added some missing stepping stone agility shortcuts
+- Added missing entrance and exit for the Experiment cave and the Mausoleum
+
 ## Version 1.16.9
 - Added support for pathfinding to multiple targets at once. This allows for requesting to find the closest destination among a set of possible alternatives
 - Added a few predefined destinations to pick from on the world map. More will be added at some point  
