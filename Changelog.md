@@ -1,3 +1,12 @@
+## Version 1.17.5
+- Fixed incorrect requirement check for the Watchtower teleport
+- Fixed incorrect requirement check for the Hajedy Shilo Village travel cart
+- Fixed incorrect requirement check for Dragon Slayer 1 wall under Crandor
+- Added level 84 agility rocks climb shortcut on Crandor
+- Updated the collision map to 2025-07-23 for the Varlamore: The Final Dawn release
+- Fixed incomplete staff of air, earth, fire and water checks to also consider the standard battlestaves
+- Added the Giantsoul amulet teleports
+
 ## Version 1.17.4
 - Using the Ardougne Teleport spell now requires having read the Ardougne teleport scroll
 - Added missing agility climbing rocks north of Eagles' Peak
