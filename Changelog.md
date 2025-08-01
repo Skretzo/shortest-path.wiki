@@ -1,3 +1,7 @@
+## Version 1.17.7
+- Added bank booths and bank chests to the world map path to closest/nearest X feature. Right-click the world map side bar entry to use
+- Added agility shortcuts for Auburn Valley
+
 ## Version 1.17.6
 - Added PoH teleportation jewellery boxes
 - Added PoH mounted amulets and capes
