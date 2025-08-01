@@ -1,3 +1,20 @@
+## Version 1.17.6
+- Added PoH teleportation jewellery boxes
+- Added PoH mounted amulets and capes
+- Added some PoH teleportation portals
+  - Annakarl
+  - Ardougne
+  - Barrows
+  - Camelot / Seers' Village
+  - Falador
+  - Kharyrll
+  - Lumbridge
+  - Varrock / Grand Exchange
+  - Yanille / Watchtower
+- Added missing house teleport skill requirements
+
+PS: the PoH teleportation options will currently be slightly inaccurate and suggested less often than expected as the pathfinder will often take an unnecessarily long path inside the house
+
 ## Version 1.17.5
 - Fixed incorrect requirement check for the Watchtower teleport
 - Fixed incorrect requirement check for the Hajedy Shilo Village travel cart
