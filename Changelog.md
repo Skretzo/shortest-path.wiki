@@ -1,3 +1,30 @@
+## Version 1.17.8
+- Added Varlamore: Auburn Valley A-I-S fairy ring
+- Fix transport info text on tiles not showing up inside instances
+- Display transport info text for PoH transports on the player character when inside the PoH as a workaround for not knowing where the transports are built inside the PoH.
+- Added more PoH teleportation portals
+  - West Ardougne
+  - Arceuus
+  - Battlefront
+  - Carrallanger
+  - Catherby
+  - Civitas illa Fortis
+  - Cemetery
+  - Draynor Manor
+  - Fenkenstrain's Castle
+  - Fishing Guild
+  - Ghorrock
+  - Harmony
+  - Kourend
+  - Lunar Isle
+  - Marim
+  - Mind Altar
+  - Salve Graveyard
+  - Senntisten
+  - Troll Stronghold
+  - Waterbirth Island
+  - Weiss
+
 ## Version 1.17.7
 - Added bank booths and bank chests to the world map path to closest/nearest X feature. Right-click the world map side bar entry to use
 - Added agility shortcuts for Auburn Valley
