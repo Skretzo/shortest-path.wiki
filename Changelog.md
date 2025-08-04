@@ -1,3 +1,8 @@
+## Version 1.17.9
+- Using a spirit tree to travel from the north to the south side of a spirit tree should no longer be suggested as often
+- Added Mos Le'Harmless to Harmony Island transport via Brother Tranquility
+- Added support for using items inside the bank (the player needs to open the bank once during each login session)
+
 ## Version 1.17.8
 - Added Varlamore: Auburn Valley A-I-S fairy ring
 - Fix transport info text on tiles not showing up inside instances
