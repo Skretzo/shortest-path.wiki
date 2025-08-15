@@ -1,3 +1,22 @@
+## Version 1.17.11
+- Added missing cave entrance for Eadgar's Cave
+- Added Miazrqa tower Rupert the Beard Grim Tales thieving crumbling wall
+- Added Rat Pits minigame teleport chat option numbers
+- Added Custodia's lake rowboat
+- Added Mountain guides for Mount Quidamortem and Auburn Valley
+- Added Custodia Mountain cave passage
+- Added 5 coins as item requirement alternative for the Shantay Pass
+- Added Dorgesh-Kaan stairs and ladders
+- Added Barbarian Assault minigame teleport unlock requirement
+
+## Version 1.17.10
+- Added Auburnvale, Tal Teklan and Kastori quetzals
+- Added Isafdar dense forest agility shortcuts
+- Renamed PvP Arena to Emir's Arena
+- Added Fossil Island Mycelium Transportation System Magic Mushtrees
+- Added weekly automated collision map workflow
+- Added Achilka boat transport network between Kastori, Tal Teklan and Gloomthorn
+
 ## Version 1.17.9
 - Using a spirit tree to travel from the north to the south side of a spirit tree should no longer be suggested as often
 - Added Mos Le'Harmless to Harmony Island transport via Brother Tranquility
