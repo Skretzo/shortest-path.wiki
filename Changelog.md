@@ -1,3 +1,35 @@
+## Version 1.17.12
+- Added the Tree Gnome Village Elkoy maze guide
+- Added a partial Land of the Goblins quest requirement for the BLQ fairy ring
+- Added magic carpets
+- Fixed the Shayzien to Hosidius stepping stone
+- Fixed the Sandicrahb boat
+- Moved the Varrock rat pits minigame teleport
+- Added Brimhaven dungeon entrance and vines
+- Added 76 agility stepping stones to Zul-Andra
+- Added new Slayer Tower shortcuts and Fossil Island zip line
+- Moved the Fossil Island rowboat
+- Fixed an incorrect wilderness level check for upstairs areas above 20 and 30 wilderness
+- Added 79 agility Kharazi Jungle vine shortcut
+- Added Karamja gloves 4 teleport to Duradel
+- Added Shilo Village ladders
+- Fixed a bug where teleports would overwrite existing transports on the same tile
+- Added Yanille Dungeon obstacle pipe
+- Added Watchtower trellis
+- Added Forthos Dungeon strange floor shortcut
+- Added Cairn Isle rocks
+- Added Yanille Dungeon staircases
+- Added Yanille Wizard's Guild staircases
+- Added Watchtower ladders
+- Added Forthos Dungeon ladders and staircases
+- Added Catacombs of Kourend vines and entrances/exits
+- Added Giants' Den entrances/exits
+- Added Barbarian Outpost agility course obstacle pipe
+- Added Kharazi Jungle entrances/exits via jungle bushes and trees with machete and axe
+- Added support for communicating the transportations used in the current path to other plugins
+- Added checks for daily achievement diary item teleports
+- Added 29 and 62 agility climbing rocks to Mount Karuulm
+
 ## Version 1.17.11
 - Added missing cave entrance for Eadgar's Cave
 - Added Miazrqa tower Rupert the Beard Grim Tales thieving crumbling wall
