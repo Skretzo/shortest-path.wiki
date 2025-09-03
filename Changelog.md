@@ -1,3 +1,15 @@
+## Version 1.17.13
+- Added stony basalt Making Friends with My Arm quest requirement
+- Added scroll to fairy ring code with active path
+- Added rooftop agility shortcuts
+- Added 70 agility hole on Fossil Island
+- Added 46 and 66 agility jutting wall in Zanaris
+- Added 85 agility rocks on Waterbirth Island
+- Added 48 agility log balance in Fremennik Province
+- Added 66 agility climbing rocks in Taverley
+- Added swamp boaty Nature Spirit quest requirement
+- Added proper fairy ring item requirement and elite diary requirement check
+
 ## Version 1.17.12
 - Added the Tree Gnome Village Elkoy maze guide
 - Added a partial Land of the Goblins quest requirement for the BLQ fairy ring
