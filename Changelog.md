@@ -1,3 +1,14 @@
+## Version 1.17.14
+- Added Lumbridge Swamp Caves entrances
+- Added 66 magic level requirement for the Yanille Magic Guild entrance door
+- The magic carpet display info should now respect quest progress
+- Added more teleportation item unlock checks
+- Teleportation items now have a new option `Unlocked` for disregarding item requirements and only  
+  considering unlock skill and quest requirements. The `All` option now also disregards skill requirements
+- Skill capes with teleports now have a 99 skill level requirement
+- Max cape, quest cape and achievement diary cape now have unlock requirements
+- The Pest Control Minigame teleport now has a 40 combat requirement
+
 ## Version 1.17.13
 - Added stony basalt Making Friends with My Arm quest requirement
 - Added scroll to fairy ring code with active path
