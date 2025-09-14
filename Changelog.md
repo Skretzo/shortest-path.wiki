@@ -1,3 +1,13 @@
+## Version 1.17.15
+- Added hunter skill cape teleport to Hunter Guild
+- Added fishing skill cape teleport to Otto's Grotto
+- Changed daily diary teleportation items from non-consumable to consumable
+- Changed amulet of eternal glory from consumable to non-consumable
+- Added the entrances/exits to the Wilderness Slayer Cave and Revenant Caves
+- Added the Wilderness Resource Area gate
+- Fix the `All (perm)` teleportation items option to only use non-consumables instead of consumables
+- Separate seasonal transports into a separate config option, e.g. League compass
+
 ## Version 1.17.14
 - Added Lumbridge Swamp Caves entrances
 - Added 66 magic level requirement for the Yanille Magic Guild entrance door
