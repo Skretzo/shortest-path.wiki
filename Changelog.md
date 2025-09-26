@@ -5,10 +5,10 @@
 - Added Climb Rocks in Hailstorm Mountains
 - Shilo Village Travel cart is free after Karamja elite diary
 - Added coin requirement to Shilo Village travel cart boarding
-- Hunter Guild rope, stairs, ladders and cave
-- Add Almera's house ladder
+- Added Hunter Guild rope, stairs, ladders and cave
+- Added Almera's house ladder
 - Fremennik sea boots 1, 2 and 3 now have 1, 3 and 5 teleports per day
-- Jiggig Crushed barricade and dungeon Stairs
+- Added Jiggig Crushed barricade and dungeon Stairs
 - Added Climb Rocks (Tears of Guthix)
 - Added 74 agility Cross Stepping stone (Lava Dragon Isle)
 - Added 82 agility Cross Stepping stone (Lava Maze)
