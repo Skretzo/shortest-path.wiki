@@ -16,7 +16,7 @@ This is what the collision map data looks like for Lumbridge at ground level in 
 
 ## Creating a collision map
 
-Source: https://github.com/Skretzo/runelite/blob/shortest-path-collision-map-dumper/cache/src/main/java/net/runelite/cache/CollisionMapDumper.java
+Source: https://github.com/Skretzo/shortest-path/blob/master/collision-map-update/CollisionMapDumper.java
 
 1. Download a cache and XTEA keys from a specific point in time (e.g. latest) from https://archive.openrs2.org/caches.
 
