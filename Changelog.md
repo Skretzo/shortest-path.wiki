@@ -9,7 +9,7 @@
 - Added more agility shortcuts
 - Added Ice Queen's lair transports
 - Added twinflame staff for infinite steam, fire and water runes
-- Added option to include the path to the closest bank when using teleports in the bank  
+- Added option to include the path to the closest bank when using teleport items only found in the bank.  
   ![image1](https://github.com/user-attachments/assets/ebd9ad01-9a28-419c-bac3-76698e096d1d)  
   This also supports paths with multiple teleports, e.g. teleporting to first get closer to the bank and then teleporting from the bank towards the target  
   ![image](https://github.com/user-attachments/assets/d7d63d0e-15c9-4203-abf4-f461ebce9add)
