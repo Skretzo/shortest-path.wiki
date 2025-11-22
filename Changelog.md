@@ -1,3 +1,10 @@
+## Version 1.17.18
+- Added missing achievement diary teleports to Kaleb Paramaya, Jungle forester and TzHaar-Mej
+- Fixed incorrect POH fairy ring skill requirement
+- Added a separate `Use teleportation portals (POH)` to distinguish from e.g. Ferox Enclave portals
+- Added Grand Exchange as a bank
+- Updated the collision map to 2025-11-19, which includes the Sailing release. This makes it possible to use the pathfinder on the oceans
+
 ## Version 1.17.17
 - Added more agility shortcuts
 - Added Ice Queen's lair transports
