@@ -1,3 +1,6 @@
+## Version 1.17.19
+- Moved the 66 agility stepping stone from Lumbridge Swamp to Kharidian Desert a few tiles to prevent an impossible noclip into the ocean
+
 ## Version 1.17.18
 - Added missing achievement diary teleports to Kaleb Paramaya, Jungle forester and TzHaar-Mej
 - Fixed incorrect POH fairy ring skill requirement
