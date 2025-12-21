@@ -1,3 +1,8 @@
+## Version 1.17.20
+- Added hard diary requirement for Camulet teleport to Enakhra's Temple
+- Fixed some Sophanem ladders
+- Fixed the Quetzacalli Gorge quetzal
+
 ## Version 1.17.19
 - Moved the 66 agility stepping stone from Lumbridge Swamp to Kharidian Desert a few tiles to prevent an impossible noclip into the ocean
 
