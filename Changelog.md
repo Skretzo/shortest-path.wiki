@@ -1,3 +1,9 @@
+## Version 1.17.21
+- Removed extra Sophanem rock entrances
+- Added climbing routes for Shayzien Lizard Canyon
+- Some incorrectly blocked invisible walls are now walkable
+- Added construction cape and max cape teleport to POH for inside the house
+
 ## Version 1.17.20
 - Added hard diary requirement for Camulet teleport to Enakhra's Temple
 - Fixed some Sophanem ladders
