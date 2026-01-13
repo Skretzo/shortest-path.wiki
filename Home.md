@@ -4,6 +4,7 @@
 * [How is the collision map obtained?](wiki/Collision-map#creating-a-collision-map)
 ### [Cross-plugin communication](wiki/Cross-plugin-communication)
 ### [Features](wiki/Features)
+### [Future features and changes](wiki/Future-features-and-changes)
 ### [Issues, bugs and feature requests](wiki/Issues,-bugs-and-feature-requests)
 ### [Pathfinding](wiki/Pathfinding)
 * [How does the pathfinding work?](wiki/Pathfinding)
