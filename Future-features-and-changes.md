@@ -28,6 +28,41 @@ private int method2164(int level, int x, int z) {
 
 ## Fixing player owned house collision data and transports
 Currently the pathfinder is using the [template chunks](https://mejrs.github.io/osrs?m=-1&z=2&p=0&x=1965&y=5729&layer=grid) of the POH as location for where the teleports/portals/etc are and assume that they are built if the player has the necessary construction level. This should be improved to store the current POH layout of the player and which teleports/portals/etc are actually built. If possible, this information should be stored in the [shortest path config](https://github.com/Skretzo/shortest-path/blob/master/src/main/java/shortestpath/ShortestPathConfig.java) as hidden entries and not in a `.runelite/shortest-path` folder. A temporary fix could be to display a text above the player character when inside the POH with information about the next transport to use.
+```java
+@ConfigItem(
+    keyName = "getHouseCollisionData",
+    name = "",
+    description = "",
+    hidden = true
+)
+default String getHouseCollisionData() {
+    return "";
+}
+
+@ConfigItem(
+    keyName = "setHouseCollisionData",
+    name = "",
+    description = ""
+)
+void setHouseCollisionData(String data);
+
+@ConfigItem(
+    keyName = "getHouseTransports",
+    name = "",
+    description = "",
+    hidden = true
+)
+default String getHouseTransports() {
+    return "";
+}
+
+@ConfigItem(
+    keyName = "setHouseTransports",
+    name = "",
+    description = ""
+)
+void setHouseTransports(String data);
+```
 
 ## Suggest alternative transport options
 Add an option to show a list of the 2-10 best transport options for alternative routes. This has been done in [PR #175](https://github.com/Skretzo/shortest-path/pull/175), but potential solutions that don't require re-computing the path 2-10 times should be explored if possible.
