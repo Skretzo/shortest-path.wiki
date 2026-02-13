@@ -1,3 +1,9 @@
+## Version 1.17.22
+- Fixed the Temple of the Eye portal teleport
+- Added agility shortcuts and entrances/exits for the Asgarnian Ice Dungeon
+- Added more config settings to toggle POH specific teleports
+- Added text info to indicate which teleport to use when the path goes through the POH 
+
 ## Version 1.17.21
 - Removed extra Sophanem rock entrances
 - Added climbing routes for Shayzien Lizard Canyon
