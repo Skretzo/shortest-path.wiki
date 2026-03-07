@@ -1,3 +1,13 @@
+## Version 1.17.23
+- Added Abyss shortcuts and various runecrafting altars
+- Added Pandemonium teleport
+- Added Sailors' amulet
+- Added the Laguna Aurorae spirit tree
+- Added Keldarim boat and minecart
+- Added CJQ fairy ring to The Great Conch
+- Added player-owned house entrance portals: Rimmington, Taverly, Pollnivneach, Rellekka, Brimhaven, Yanille, Prifddinas, Hosidius  and Aldarin
+- Added new player-owned house portals to Trollheim, Paddewwa, Lassar, Dareeyak, Ourania, Barbarian Outpost, Port Khazard, Ice Plateau and Respawn
+
 ## Version 1.17.22
 - Fixed the Temple of the Eye portal teleport
 - Added agility shortcuts and entrances/exits for the Asgarnian Ice Dungeon
