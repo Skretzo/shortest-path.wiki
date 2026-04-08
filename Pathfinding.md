@@ -70,11 +70,11 @@ _Direction priority order: 0 = centre, 1 = west, 2 = east, 3 = south, 4 = north,
 ```java
 while (!boundary.isEmpty() || !pending.isEmpty()) {
     Node node = boundary.peekFirst();
-    Node p = pending.peek();
+    Node p = pending.peek();   // return the minimum priority element without removing it
 
     if (p != null && (node == null || p.cost < node.cost)) {
         boundary.addFirst(p);
-        pending.poll();
+        pending.poll();   // remove the minimum priority element
     }
 
     node = boundary.removeFirst();
