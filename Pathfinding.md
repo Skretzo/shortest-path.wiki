@@ -84,8 +84,8 @@ while (!boundary.isEmpty() || !pending.isEmpty()) {
         break;
     }
 
-    int distance = Node.distanceBetween(node.position, target);
-    long heuristic = distance + Node.distanceBetween(node.position, target, 2);
+    int distance = WorldPointUtil.distanceBetween(node.position, target);
+    long heuristic = distance + (long) WorldPointUtil.distanceBetween(node.position, target, 2);
     if (heuristic < bestHeuristic || (heuristic <= bestHeuristic && distance < bestDistance)) {
         bestDistance = distance;
         bestHeuristic = heuristic;
