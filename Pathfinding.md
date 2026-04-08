@@ -1,5 +1,5 @@
 ## Algorithm
-OSRS appears to be using the [Breadth-first search (BFS)](https://en.wikipedia.org/wiki/Breadth-first_search) graph algorithm for calculating paths. The plugin is thus implementing BFS to attempt to accurately recreate the same paths as the in-game character would follow.
+OSRS appears to be using the [Breadth-first search (BFS)](https://en.wikipedia.org/wiki/Breadth-first_search) graph algorithm for calculating paths. The plugin is thus implementing BFS to attempt to accurately recreate the same paths as the in-game character would follow. Additionally, it uses a priority queue to handle transports (e.g. teleports), which makes the full algorithm BFS + [Dijkstra](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm).
 
 However, OSRS pathfinding requires certain considerations and small modifications to traditional BFS:
 * The game is using [Chebyshev distance (also known as chessboard distance)](https://en.wikipedia.org/wiki/Chebyshev_distance) for movement, meaning that the distance to directly adjacent tiles and diagonally adjacent tiles both have a length of 1. Consequently, each game tile has 8 neighbour tiles instead of 4.
@@ -65,3 +65,32 @@ _Chebyshev distance geometry: numbers represent distance from the centre tile_
 </table>
 
 _Direction priority order: 0 = centre, 1 = west, 2 = east, 3 = south, 4 = north, 5 = south-west, 6 = south-east, 7 = north-west, 8 = north-east_
+
+## Simple code version
+```java
+while (!boundary.isEmpty() || !pending.isEmpty()) {
+    Node node = boundary.peekFirst();
+    Node p = pending.peek();
+
+    if (p != null && (node == null || p.cost < node.cost)) {
+        boundary.addFirst(p);
+        pending.poll();
+    }
+
+    node = boundary.removeFirst();
+
+    if (node.position.equals(target) || !config.isNear(start)) {
+        path = node.getPath();
+        break;
+    }
+
+    int distance = Node.distanceBetween(node.position, target);
+    long heuristic = distance + Node.distanceBetween(node.position, target, 2);
+    if (heuristic < bestHeuristic || (heuristic <= bestHeuristic && distance < bestDistance)) {
+        bestDistance = distance;
+        bestHeuristic = heuristic;
+    }
+
+    addNeighbors(node);
+}
+```
