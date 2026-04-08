@@ -79,7 +79,7 @@ while (!boundary.isEmpty() || !pending.isEmpty()) {
 
     node = boundary.removeFirst();
 
-    if (node.position.equals(target) || !config.isNear(start)) {
+    if (node.position.equals(target)) {
         path = node.getPath();
         break;
     }
