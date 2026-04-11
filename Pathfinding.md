@@ -67,30 +67,40 @@ _Chebyshev distance geometry: numbers represent distance from the centre tile_
 _Direction priority order: 0 = centre, 1 = west, 2 = east, 3 = south, 4 = north, 5 = south-west, 6 = south-east, 7 = north-west, 8 = north-east_
 
 ## Simple code version
-Below is a simplified version of the code for the pathfinding algorithm. `boundary` is a first-in-first-out (FIFO) queue to handle the BFS for standard walking, while `pending` is a priority queue to handle the Dijkstra for transports (e.g. teleports and boats). The pending transports are ordered based on cumulative minimum cost, which is based on the number of ticks (0.6 seconds) it takes to use the transport and the cost of the previous node. Whichever node from the FIFO boundary queue or pending priority queue has the lowest cost will be the next node to visit in the search. If the current node position is the same as the target destination the search stops. Otherwise it will continue until all reachable tiles have been explored. The `distance` (which uses Chebyshev distance) and `heuristic` (which uses [Manhattan distance, also known as Taxicab distance](https://en.wikipedia.org/wiki/Taxicab_geometry)) logic is only used to resolve ties when the target destination is unreachable. This is necessary because the game will no longer prioritize straight-line movement over diagonal movement when trying to get as close as possible to the target destination. Finally, the neighbours of the current node are added in the west, east, ... , north-east prioritization order to the FIFO boundary queue or pending priority queue depending on whether they are standard nodes or transport nodes.
+Below is a simplified version of the code for the pathfinding algorithm. `boundary` is a first-in-first-out (FIFO) queue to handle the BFS for standard walking, while `pending` is a priority queue to handle the Dijkstra for transports (e.g. teleports and boats). The pending transports are ordered based on cumulative minimum cost, which is based on the number of ticks (0.6 seconds) it takes to use the transport and the cost of the previous node. Whichever node from the FIFO boundary queue or pending priority queue has the lowest cost will be the next node to visit in the search. If the current node position is the same as the target destination the search stops. Otherwise it will continue until all reachable tiles have been explored. The logic with `remainingDistance` (which uses [Euclidean squared distance](https://en.wikipedia.org/wiki/Euclidean_distance#Squared_Euclidean_distance)), `travelledDistance` (which uses Chebyshev distance) and `x` and `y` coordinates is only used to resolve ties when the target destination is unreachable. This is necessary because the game will no longer prioritize straight-line movement over diagonal movement when trying to get as close as possible to the target destination. Finally, the neighbours of the current node are added in the west, east, ... , north-east prioritization order to the FIFO boundary queue or pending priority queue depending on whether they are standard nodes or transport nodes.
 ```java
 while (!boundary.isEmpty() || !pending.isEmpty()) {
     Node node = boundary.peekFirst();
     Node p = pending.peek();   // return the minimum priority element without removing it
 
     if (p != null && (node == null || p.cost < node.cost)) {
-        boundary.addFirst(p);
-        pending.poll();   // remove the minimum priority element
+        node = pending.poll();   // remove and return the minimum priority element
+    } else {
+        node = boundary.removeFirst();
     }
 
-    node = boundary.removeFirst();
+    updateWildernessLevel(node);
 
     if (node.position.equals(target)) {
         path = node.getPath();
         break;
     }
 
-    int distance = WorldPointUtil.distanceBetween(node.position, target);
-    long heuristic = distance + (long) WorldPointUtil.distanceBetween(node.position, target, 2);
-    if (heuristic < bestHeuristic || (heuristic <= bestHeuristic && distance < bestDistance)) {
+    int travelledDistance = node.cost;
+    int x = node.positionX;
+    int y = node.positionY;
+    int dx = target.positionX - x;
+    int dy = target.positionY - y;
+    int remainingDistance = dx * dx + dy * dy;
+    if ((remainingDistance < bestRemainingDistance) ||
+        (remainingDistance == bestRemainingDistance && travelledDistance < bestTravelledDistance) ||
+        (remainingDistance == bestRemainingDistance && travelledDistance == bestTravelledDistance && x < bestX) ||
+        (remainingDistance == bestRemainingDistance && travelledDistance == bestTravelledDistance && x == bestX && y < bestY)) {
         path = node.getPath();
-        bestDistance = distance;
-        bestHeuristic = heuristic;
+        bestRemainingDistance = remainingDistance;
+        bestTravelledDistance = travelledDistance;
+        bestX = x;
+        bestY = y;
     }
 
     addNeighbors(node);
